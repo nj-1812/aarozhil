@@ -1,0 +1,6 @@
+{
+  "name": "AAROZHIL",
+  "description": "Unified AI-powered Business Growth Operating System for MSMEs with voice-first multilingual support across six venture categories.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
